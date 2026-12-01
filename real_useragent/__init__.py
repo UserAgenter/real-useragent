@@ -4,7 +4,7 @@ import random
 import requests.utils
 from .agent import UserAgent
 
-__version__ = "1.1.5"
+__version__ = "1.1.6"
 
 UA_PLATFORM = sys.platform
 

